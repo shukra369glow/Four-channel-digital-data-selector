@@ -1,0 +1,9 @@
+module MUX_4X1_PROJECT
+input [0:0] I0
+input [0:0] I1
+input [0:0] I2
+input [0:0] I3
+input [0:0] S0
+input [0:0] S1
+output [0:0] Y
+output [0:0] Y_EN
