@@ -25,4 +25,4 @@ By combining Verilog HDL modeling, simulation planning, and physical breadboard 
 
 * **Everyday consumer gear:** Mirror the same "many inputs, one output" switching idea used when choosing among HDMI, streaming, or cable sources on a TV.
 
-From a single blinking LED on a breadboard to the engines inside modern electronics, you have turned a textbook rule into something you can actually wire up and see work—kept building, kept experimenting, and enjoyed every bit of out project showcase!
+From a single blinking LED on a breadboard to the engines inside modern electronics, you have turned a textbook rule into something you can actually wire up and see work—kept building, kept experimenting, and enjoyed every bit of our project showcase!
